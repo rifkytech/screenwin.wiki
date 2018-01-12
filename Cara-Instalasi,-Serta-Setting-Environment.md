@@ -2,7 +2,8 @@
 Untuk Melalukan Instalasi Berikut Caranya :
 
 Install Aplikasi GNU Terminal Tambahan, (MINGW, CYGWIN)
-Download Repository Ini Di [SINI](https://github.com/rifkytech/screenwin/archive/master.zip) , Atau Menggunakan Aplikasi Git / Terminal `git clone https://github.com/rifkytech/screenwin.git`
+Download Repository Ini Di [SINI](https://github.com/rifkytech/screenwin/archive/master.zip) , 
+Atau Menggunakan Aplikasi Git / Terminal    `git clone https://github.com/rifkytech/screenwin.git`
 Setelah Di Download , Ketik `cd screenwin`
 Test Software nya dengan ketik perintah `sh screenwin`
 
